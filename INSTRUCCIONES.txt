@@ -1,0 +1,20 @@
+🚌 Rutas Los Olivos - Guía de Ejecución
+
+1. ¿Qué debe estar instalado primero en la PC?
+
+Node.js: Descárgalo e instálalo desde nodejs.org (versión LTS).
+
+(Opcional) App Expo Go en el celular si se desea ver desde el teléfono (debe estar en el mismo Wi-Fi que la PC).
+
+2. ¿Cómo ejecutar el proyecto después de descargarlo?
+
+Abre la carpeta del proyecto en Visual Studio Code, abre la terminal (Ctrl + Ñ) y ejecuta estos dos comandos en orden:
+
+Instalar las librerías del proyecto (se hace una sola vez):
+
+"npm install"
+
+
+Iniciar la aplicación:
+
+"npx expo start"
